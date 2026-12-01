@@ -3740,27 +3740,6 @@
     ]
   },
   {
-    "id": "node/11101910992",
-    "name": "Kanbu Sushi",
-    "lat": 42.2446818,
-    "lon": -83.7375348,
-    "type": "restaurant",
-    "brand": null,
-    "cuisine": [
-      "sushi"
-    ],
-    "address": "777 E Eisenhower Pkwy  Ste 110",
-    "phone": "+17349295721",
-    "opening_hours": "Mo-Sa 11:00-15:00,16:30-20:30",
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "sources": [
-      "osm",
-      "overture"
-    ]
-  },
-  {
     "id": "node/4935570686",
     "name": "Kanbu Sushi Downtown",
     "lat": 42.2796485,
@@ -4842,28 +4821,6 @@
     "website": "https://www.namasteflavoursannarbor.com/",
     "instagram": null,
     "facebook": "1040087732862373",
-    "sources": [
-      "osm",
-      "overture"
-    ]
-  },
-  {
-    "id": "node/5024950005",
-    "name": "Neopapalis",
-    "lat": 42.2777185,
-    "lon": -83.742879,
-    "type": "restaurant",
-    "brand": null,
-    "cuisine": [
-      "pizza",
-      "sandwich"
-    ],
-    "address": "500 East William Street",
-    "phone": "+1-734-929-2227",
-    "opening_hours": "Mo-Su 11:00-23:00",
-    "website": "http://www.neopapalis.com/",
-    "instagram": null,
-    "facebook": null,
     "sources": [
       "osm",
       "overture"
