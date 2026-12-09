@@ -8795,5 +8795,24 @@
       "osm",
       "overture"
     ]
+  },
+  {
+    "id": "node/3196356474",
+    "name": "Zoup",
+    "lat": 42.3037369,
+    "lon": -83.7093417,
+    "type": "fast_food",
+    "brand": null,
+    "cuisine": [],
+    "address": "2619 Plymouth Road",
+    "phone": "+17349979070",
+    "opening_hours": null,
+    "website": "https://www.zoup.com",
+    "instagram": null,
+    "facebook": null,
+    "sources": [
+      "osm",
+      "overture"
+    ]
   }
 ]
