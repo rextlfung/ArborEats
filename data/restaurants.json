@@ -3953,12 +3953,13 @@
     "type": "restaurant",
     "brand": null,
     "cuisine": [
+      "chinese",
       "noodle"
     ],
-    "address": "1235 S University Ave",
-    "phone": "+17342632888",
+    "address": "1235 South University Avenue",
+    "phone": "+1-734-263-2888",
     "opening_hours": "Tu-Sa 11:00-15:00,16:30-21:00; Su 11:30-15:00,16:30-21:00; Mo off",
-    "website": "https://www.lancitynoodles.com",
+    "website": "https://www.lancitynoodles.com/",
     "instagram": null,
     "facebook": null,
     "sources": [
