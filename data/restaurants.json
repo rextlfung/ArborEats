@@ -1781,6 +1781,27 @@
     ]
   },
   {
+    "id": "node/14487180392",
+    "name": "CoCo",
+    "lat": 42.298753,
+    "lon": -83.7214778,
+    "type": "cafe",
+    "brand": null,
+    "cuisine": [
+      "bubble tea"
+    ],
+    "address": "1731 Plymouth Rd",
+    "phone": "+17343689943",
+    "opening_hours": "Su-Th 12:00-20:00; Fr,Sa 12:00-21:00",
+    "website": "http://www.cocoteaannarbor.com/",
+    "instagram": null,
+    "facebook": "537377810049263",
+    "sources": [
+      "osm",
+      "overture"
+    ]
+  },
+  {
     "id": "node/5914646541",
     "name": "Cold Stone Creamery",
     "lat": 42.2557877,
@@ -2247,6 +2268,25 @@
     "website": "https://www.thedesiruchulu.com/",
     "instagram": null,
     "facebook": "1347754111750868",
+    "sources": [
+      "osm",
+      "overture"
+    ]
+  },
+  {
+    "id": "node/14484769559",
+    "name": "Detroit Pizza Pub",
+    "lat": 42.2826615,
+    "lon": -83.7486229,
+    "type": "pub",
+    "brand": null,
+    "cuisine": [],
+    "address": "207 North Main Street",
+    "phone": "+17347807344",
+    "opening_hours": null,
+    "website": "http://Detroitpizzapub.com/",
+    "instagram": null,
+    "facebook": "391309197392278",
     "sources": [
       "osm",
       "overture"
@@ -4446,9 +4486,9 @@
     "brand": null,
     "cuisine": [],
     "address": "302 South State Street",
-    "phone": "+17346621700",
-    "opening_hours": null,
-    "website": "http://michigancreamery.com/",
+    "phone": "+1-734-662-1700",
+    "opening_hours": "Mo-Su 13:00-23:00",
+    "website": "https://michigancreamery.com/",
     "instagram": null,
     "facebook": "1080796572064028",
     "sources": [
@@ -8092,27 +8132,6 @@
     "website": "https://www.timhortons.com/store-locator/store/restaurant_70969",
     "instagram": null,
     "facebook": "115313041819761",
-    "sources": [
-      "osm",
-      "overture"
-    ]
-  },
-  {
-    "id": "node/1023694336",
-    "name": "Tios Mexican Cafe",
-    "lat": 42.2795299,
-    "lon": -83.7433811,
-    "type": "restaurant",
-    "brand": null,
-    "cuisine": [
-      "mexican"
-    ],
-    "address": "401 East Liberty Street",
-    "phone": "+1 734 761 6650",
-    "opening_hours": "Mo-Sa 10:00-02:00",
-    "website": "https://www.tiosmexicancafe.com/",
-    "instagram": null,
-    "facebook": null,
     "sources": [
       "osm",
       "overture"
