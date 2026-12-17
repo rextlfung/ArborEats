@@ -704,7 +704,8 @@
     "instagram": null,
     "facebook": null,
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -1260,7 +1261,7 @@
     "address": "3150 Boardwalk Drive",
     "phone": "+17349979464",
     "opening_hours": null,
-    "website": "https://www.buffalowildwings.com/locations/us/mi/ann-arbor/3150-boardwalk-drive/sports-bar-934?utm_source=fb&utm_medium=yext",
+    "website": "http://www.buffalowildwings.com/locations/us/mi/ann-arbor/3150-boardwalk-drive/sports-bar-934?utm_source=fb&utm_medium=yext",
     "instagram": null,
     "facebook": "210063385862167",
     "sources": [
@@ -1322,9 +1323,9 @@
     "instagram": null,
     "facebook": null,
     "sources": [
-      "osm"
-    ],
-    "overture_says_closed": true
+      "osm",
+      "overture"
+    ]
   },
   {
     "id": "node/4997286406",
@@ -1485,7 +1486,8 @@
     "instagram": "caseystavern_annarbor",
     "facebook": "caseystavern",
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -2000,9 +2002,10 @@
     "opening_hours": "10:00-23:00",
     "website": "https://locations.cottageinn.com/cottage-inn-pizza-24a881696402",
     "instagram": null,
-    "facebook": null,
+    "facebook": "104940576215242",
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -2142,9 +2145,10 @@
     "opening_hours": "Mo off; Tu-Sa 07:30-15:30; Su 08:30-15:30",
     "website": "https://www.curious-coffee.com/",
     "instagram": null,
-    "facebook": null,
+    "facebook": "613214855215705",
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -2284,9 +2288,9 @@
     "address": "207 North Main Street",
     "phone": "+17347807344",
     "opening_hours": null,
-    "website": "http://Detroitpizzapub.com/",
+    "website": "https://www.detroitpizzapub.com/",
     "instagram": null,
-    "facebook": "391309197392278",
+    "facebook": null,
     "sources": [
       "osm",
       "overture"
@@ -2537,10 +2541,9 @@
     "opening_hours": "Mo-We 11:00-22:00; Th-Sa 11:00-04:00; Su 11:00-02:00",
     "website": "https://eatthaiannarbor.com/",
     "instagram": null,
-    "facebook": "903530806166122",
+    "facebook": null,
     "sources": [
-      "osm",
-      "overture"
+      "osm"
     ]
   },
   {
@@ -4694,7 +4697,7 @@
     "opening_hours": "Mo-Su 08:00-21:00",
     "website": "https://www.mokanco.com/locations/ann-arbor",
     "instagram": null,
-    "facebook": null,
+    "facebook": "998629286659512",
     "sources": [
       "osm",
       "overture"
@@ -5339,9 +5342,10 @@
     "opening_hours": "11:00-23:00",
     "website": null,
     "instagram": "palacetang.hotpot",
-    "facebook": null,
+    "facebook": "1219166624617828",
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -5417,14 +5421,15 @@
     "cuisine": [
       "chinese"
     ],
-    "address": null,
-    "phone": null,
+    "address": "620 Briarwood Cir",
+    "phone": "+17349943696",
     "opening_hours": null,
-    "website": null,
+    "website": "http://www.pandaexpress.com/",
     "instagram": null,
-    "facebook": null,
+    "facebook": "137393970162446",
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -6085,10 +6090,11 @@
     "phone": "+1-734-369-2109",
     "opening_hours": "Mo-Su 08:00-23:00",
     "website": "https://qahwahhouse.com/",
-    "instagram": null,
+    "instagram": "qahwah_house",
     "facebook": null,
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -6649,7 +6655,7 @@
     "address": "3030 Washtenaw Avenue",
     "phone": "+17344124762",
     "opening_hours": "Mo-Sa 11:00-22:00; Su 11:00-21:00",
-    "website": "https://www.shakeshack.com/location/ann-arbor-mi?utm_source=facebook&utm_medium=listing",
+    "website": "https://www.shakeshack.com/location/ann-arbor-mi/",
     "instagram": null,
     "facebook": "507841976625071",
     "sources": [
@@ -6709,7 +6715,7 @@
     "cuisine": [
       "middle eastern"
     ],
-    "address": "777 E Eisenhower Pkwy #110",
+    "address": "2993 S State St",
     "phone": "+1-734-369-6552",
     "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-15:00",
     "website": "https://www.shawarmashopandbakery.com/",
@@ -7022,7 +7028,7 @@
     "opening_hours": null,
     "website": "https://www.starbucks.com/store-locator/store/14031/arborland-washtenaw-us-23-3601-washtenaw-ave-ann-arbor-mi-481045277-us",
     "instagram": null,
-    "facebook": null,
+    "facebook": "102999769759402",
     "sources": [
       "osm",
       "overture"
@@ -7191,7 +7197,7 @@
     "opening_hours": "Mo-Sa 10:00-22:00; Su 11:00-22:00",
     "website": "https://restaurants.subway.com/united-states/mi/ann-arbor/902-south-state-st",
     "instagram": null,
-    "facebook": null,
+    "facebook": "182688321764500",
     "sources": [
       "osm",
       "overture"
@@ -8235,7 +8241,7 @@
     "opening_hours": null,
     "website": "http://www.tomukun.com",
     "instagram": null,
-    "facebook": "342152217266",
+    "facebook": "260365070807144",
     "sources": [
       "osm",
       "overture"
@@ -8358,9 +8364,10 @@
     "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 10:30-20:00",
     "website": "https://dining.umich.edu/menus-locations/dining-halls/twigs-at-oxford/",
     "instagram": null,
-    "facebook": null,
+    "facebook": "436525163056361",
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
@@ -8462,9 +8469,9 @@
     "address": "522 East William Street",
     "phone": "+17344368945",
     "opening_hours": null,
-    "website": "https://www.orderunitea.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search",
+    "website": "http://uniteaannarbor.com",
     "instagram": null,
-    "facebook": null,
+    "facebook": "624641390740939",
     "sources": [
       "osm",
       "overture"
@@ -8502,9 +8509,10 @@
     "opening_hours": "Tu-Fr 11:00-22:00; Sa 10:00-22:00; Su 10:00-15:00",
     "website": "https://experience4m.com/",
     "instagram": null,
-    "facebook": null,
+    "facebook": "110455981768433",
     "sources": [
-      "osm"
+      "osm",
+      "overture"
     ]
   },
   {
