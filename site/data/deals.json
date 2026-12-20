@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:33:13.896Z",
+  "generated_at": "2026-12-20T10:38:58.925Z",
   "restaurants_checked": 431,
   "restaurants": [
     {
@@ -33,7 +33,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -54,7 +54,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -75,7 +75,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -96,7 +96,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -117,7 +117,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -138,7 +138,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/weekly-lineup",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -159,7 +159,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/weekly-lineup",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -180,7 +180,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/weekly-lineup",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -201,7 +201,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/weekly-lineup",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -222,7 +222,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/weekly-lineup",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -243,7 +243,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.a2alleybar.com/weekly-lineup",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -264,7 +264,7 @@
           "confidence": "high",
           "from_image": "https://images.squarespace-cdn.com/content/v1/60dc71a8927a991c5db276ea/70282f53-5b2c-44d0-a7cb-8629b9823fd6/2652342_AlleyBarMenu8-28-25_A-Front_082825.jpg",
           "source_url": "https://www.a2alleybar.com/menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -285,7 +285,7 @@
           "confidence": "high",
           "from_image": "https://images.squarespace-cdn.com/content/v1/60dc71a8927a991c5db276ea/616b9df5-2920-4268-abc1-5a8fa27764f0/2652342_AlleyBarMenu8-28-25_Back_082825.jpg",
           "source_url": "https://www.a2alleybar.com/menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -321,7 +321,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.applebees.com/en-us/mi/ann-arbor/1005-w.-eisenhower-parkway-80061",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -340,7 +340,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.applebees.com/en-us/mi/ann-arbor/1005-w.-eisenhower-parkway-80061",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -376,7 +376,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://ashleys.com/ann-arbor-state-street-district-ashley-s-events",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -401,7 +401,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://ashleys.com/ann-arbor-state-street-district-ashley-s-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -426,7 +426,28 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://ashleys.com/ann-arbor-state-street-district-ashley-s-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
+          "reviewed": false
+        },
+        {
+          "title": "Specials",
+          "description": "1/2 off Bottles of Wine All Day!",
+          "price": "1/2 off",
+          "days": [
+            "sun"
+          ],
+          "start_time": "11:30",
+          "end_time": "00:00",
+          "category": "drink",
+          "kind": "recurring",
+          "valid_until": null,
+          "conditions": null,
+          "platform": "in_house",
+          "quote": "1/2 off Bottles of Wine All Day!",
+          "confidence": "high",
+          "from_image": null,
+          "source_url": "https://ashleys.com/ann-arbor-state-street-district-ashley-s-happy-hours-specials",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -447,7 +468,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://ashleys.com/ann-arbor-state-street-district-ashley-s-happy-hours-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -472,7 +493,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://ashleys.com/ann-arbor-state-street-district-ashley-s-happy-hours-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -493,7 +514,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://ashleys.com/ann-arbor-state-street-district-ashley-s-happy-hours-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -537,7 +558,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -562,7 +583,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -587,7 +608,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -612,7 +633,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -637,7 +658,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -662,7 +683,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -687,7 +708,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -712,7 +733,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -737,7 +758,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -762,7 +783,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -787,7 +808,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -812,7 +833,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -837,7 +858,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -862,7 +883,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -887,7 +908,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://asianlegendannarbor.com/Lunch.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -908,25 +929,6 @@
       "instagram": "bwwings",
       "deals": [
         {
-          "title": "LIMITED TIME ONLY",
-          "description": "This is a big dill. Try it with 20 bone-in wings + large fries + 4 dips for $21.99.",
-          "price": "$21.99",
-          "days": [],
-          "start_time": null,
-          "end_time": null,
-          "category": "food",
-          "kind": "limited_time",
-          "valid_until": null,
-          "conditions": "Chain-wide offer; price and participation may vary by location",
-          "platform": "in_house",
-          "quote": "This is a big dill. Try it with 20 bone-in wings + large fries + 4 dips for $21.99.",
-          "confidence": "high",
-          "from_image": null,
-          "source_url": "https://www.buffalowildwings.com/promos",
-          "verified_at": "2026-12-19T10:27:41.252Z",
-          "reviewed": false
-        },
-        {
           "title": "BOGO Wing Tuesday",
           "description": "BOGO Wing Tuesday",
           "price": "BOGO",
@@ -944,7 +946,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.buffalowildwings.com/promos",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -982,7 +984,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://cantinaannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1004,7 +1006,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://cantinaannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1026,7 +1028,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://cantinaannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1048,7 +1050,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://cantinaannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1070,7 +1072,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://cantinaannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1092,7 +1094,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://cantinaannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1130,7 +1132,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://eatchapala.com/ann-arbor-ann-arbor-chapala-mexican-restaurant-specials-ann-arbor",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1151,7 +1153,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://eatchapala.com/ann-arbor-ann-arbor-chapala-mexican-restaurant-specials-ann-arbor",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1172,7 +1174,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://eatchapala.com/ann-arbor-ann-arbor-chapala-mexican-restaurant-specials-ann-arbor",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1208,7 +1210,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.chilis.com/menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1244,7 +1246,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.coldstonecreamery.com/stores/ice-cream-near-ann-arbor/21095",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1283,7 +1285,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.corattispizzeria.com/ann-arbor",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1305,7 +1307,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.corattispizzeria.com/ann-arbor",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1327,7 +1329,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.corattispizzeria.com/ann-arbor",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1346,7 +1348,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.corattispizzeria.com/u-of-m-hospital-staff-discount",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1365,7 +1367,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.corattispizzeria.com/u-of-m-hospital-staff-discount",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1384,7 +1386,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.corattispizzeria.com/u-of-m-hospital-staff-discount",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1424,7 +1426,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.thedesiruchulu.com/menu-card",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1447,7 +1449,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.thedesiruchulu.com/menu-card",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1520,7 +1522,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.dunkindonuts.com/locations/us/mi/ann-arbor/342-south-state-street/store-365091/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1539,7 +1541,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.dunkindonuts.com/locations/us/mi/ann-arbor/342-south-state-street/store-365091/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1576,7 +1578,7 @@
           "platform": "in_house",
           "quote": "25% off ALL DRINKS AND APPS 3-5pm",
           "source_url": "https://www.charleysannarbor.com/happy-hour",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -1595,7 +1597,7 @@
           "platform": "in_house",
           "quote": "$15 mug purchase & first drink fill up",
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -1614,7 +1616,7 @@
           "platform": "in_house",
           "quote": "$6.99 Burger, Fries, and a soda.",
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -1639,7 +1641,7 @@
           "from_image": null,
           "auto": true,
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1661,7 +1663,7 @@
           "from_image": null,
           "auto": true,
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1683,7 +1685,7 @@
           "from_image": null,
           "auto": true,
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1705,7 +1707,7 @@
           "from_image": null,
           "auto": true,
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1727,7 +1729,7 @@
           "from_image": null,
           "auto": true,
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1749,7 +1751,7 @@
           "from_image": null,
           "auto": true,
           "source_url": "https://www.charleysannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1785,7 +1787,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://hazelcoffee.co/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -1825,7 +1827,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1846,7 +1848,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1867,7 +1869,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1888,7 +1890,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1910,7 +1912,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1932,7 +1934,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1954,7 +1956,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1975,7 +1977,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -1996,7 +1998,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://heidelbergannarbor.com/ann-arbor-heidelberg-restaurant-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2032,7 +2034,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.honeybaked.com/stores/2130",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2051,7 +2053,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.honeybaked.com/stores/2130",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2070,7 +2072,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.honeybaked.com/stores/2130",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2089,7 +2091,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.honeybaked.com/stores/2130",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2108,7 +2110,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.honeybaked.com/stores/2130",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2127,7 +2129,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.honeybaked.com/stores/2130",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2169,7 +2171,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.hopcat.com/ann-arbor/happy-hour",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2194,7 +2196,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.hopcat.com/ann-arbor/happy-hour",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2219,7 +2221,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.hopcat.com/ann-arbor/happy-hour",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2244,7 +2246,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.hopcat.com/ann-arbor/happy-hour",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2265,7 +2267,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.hopcat.com/ann-arbor/home",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2301,7 +2303,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://littlecaesars.com/en-us/store/1213/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2320,7 +2322,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://littlecaesars.com/en-us/store/1213/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2356,7 +2358,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://littlecaesars.com/en-us/store/101/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2375,7 +2377,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://littlecaesars.com/en-us/store/101/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2411,7 +2413,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://locations.moes.com/mi/ann-arbor/857-w-eisenhower-pky",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2447,7 +2449,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://locations.noodles.com/mi/ann-arbor/3601-washtenaw-ave",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2483,7 +2485,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.noodles.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2519,7 +2521,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.olivegarden.com/specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2558,7 +2560,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.pizzabobs.net/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2580,7 +2582,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.pizzabobs.net/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2601,7 +2603,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.pizzabobs.net/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2622,7 +2624,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.pizzabobs.net/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2643,7 +2645,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.pizzabobs.net/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2679,7 +2681,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.playabowls.com/policies/current-promotions",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2763,7 +2765,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.rappourt.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2799,7 +2801,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.redrobin.com/locations/mi/annarbor/ann-arbor-499",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2818,7 +2820,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.redrobin.com/locations/mi/annarbor/ann-arbor-499",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2843,7 +2845,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.redrobin.com/happy-hour",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2868,7 +2870,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.redrobin.com/happy-hour",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -2902,7 +2904,7 @@
           "platform": "in_house",
           "quote": "Tequila Tuesday during the school year for half-off tequila drink specials",
           "source_url": "https://www.ricksamericancafe.com/specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -2921,7 +2923,7 @@
           "platform": "in_house",
           "quote": "Thursdays for $3 drinks of all kinds and $6 beer pitchers",
           "source_url": "https://www.ricksamericancafe.com/specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         }
       ]
@@ -2957,7 +2959,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/specials/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2978,7 +2980,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/specials/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -2999,7 +3001,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/specials/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3020,7 +3022,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/specials/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3041,7 +3043,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/restaurant-menu/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3062,7 +3064,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/restaurant-menu/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3083,7 +3085,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/restaurant-menu/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3104,7 +3106,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/restaurant-menu/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3125,7 +3127,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "http://scorekeepersa2.com/restaurant-menu/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3161,7 +3163,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.subway.com/united-states/mi/ann-arbor/1251-north-maple",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3197,7 +3199,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.subway.com/united-states/mi/ann-arbor/3098-platt-rd",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3233,7 +3235,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.subway.com/united-states/mi/ann-arbor/1315-s-university-ave",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3269,7 +3271,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.subway.com/united-states/mi/ann-arbor/902-south-state-st",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3305,7 +3307,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.subway.com/united-states/mi/ann-arbor/3395-a-plymouth-road",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3341,7 +3343,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://restaurants.subway.com/united-states/mi/ann-arbor/2410-w-stadium-blvd",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3377,7 +3379,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://locations.tacobell.com/mi/ann-arbor/1655-plymouth-rd.html",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3413,7 +3415,7 @@
           "platform": "in_house",
           "quote": "25% off oysters all night long",
           "source_url": "https://www.blackpearlannarbor.com/weekly-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -3432,7 +3434,7 @@
           "platform": "in_house",
           "quote": "$7 a la carte tacos",
           "source_url": "https://www.blackpearlannarbor.com/weekly-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -3451,7 +3453,7 @@
           "platform": "in_house",
           "quote": "50% off Select bottles of wine",
           "source_url": "https://www.blackpearlannarbor.com/weekly-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -3470,7 +3472,7 @@
           "platform": "in_house",
           "quote": "Offering 15% off your bill if you currently work in the restaurant industry.",
           "source_url": "https://www.blackpearlannarbor.com/weekly-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -3492,7 +3494,7 @@
           "platform": "in_house",
           "quote": "Happy Hour is Monday through Thursday from 5-6PM and Friday & Saturday from 4-5PM.",
           "source_url": "https://www.blackpearlannarbor.com/weekly-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -3512,7 +3514,7 @@
           "platform": "in_house",
           "quote": "Happy Hour is Monday through Thursday from 5-6PM and Friday & Saturday from 4-5PM.",
           "source_url": "https://www.blackpearlannarbor.com/weekly-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": true
         },
         {
@@ -3534,7 +3536,7 @@
           "from_image": null,
           "auto": true,
           "source_url": "https://www.blackpearlannarbor.com/weekly-specials",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3553,27 +3555,6 @@
       "instagram": "blindpig_annarbor",
       "deals": [
         {
-          "title": "All Ages | $30.15",
-          "description": "All Ages | $30.15",
-          "price": "$30.15",
-          "days": [
-            "sat"
-          ],
-          "start_time": null,
-          "end_time": null,
-          "category": "drink",
-          "kind": "recurring",
-          "valid_until": null,
-          "conditions": null,
-          "platform": "in_house",
-          "quote": "All Ages | $30.15",
-          "confidence": "high",
-          "from_image": null,
-          "source_url": "https://blindpigmusic.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
-          "reviewed": false
-        },
-        {
           "title": "All Ages | $16.41",
           "description": "All Ages | $16.41",
           "price": "$16.41",
@@ -3591,7 +3572,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://blindpigmusic.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3612,7 +3593,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://blindpigmusic.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3656,7 +3637,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://thechophouserestaurant.com/ann-arbor-the-chop-house-ann-arbor-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3683,7 +3664,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://thechophouserestaurant.com/ann-arbor-the-chop-house-ann-arbor-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3710,7 +3691,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://thechophouserestaurant.com/ann-arbor-the-chop-house-ann-arbor-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3737,7 +3718,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://thechophouserestaurant.com/ann-arbor-the-chop-house-ann-arbor-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3764,7 +3745,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://thechophouserestaurant.com/ann-arbor-the-chop-house-ann-arbor-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3791,7 +3772,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://thechophouserestaurant.com/ann-arbor-the-chop-house-ann-arbor-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3818,7 +3799,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://thechophouserestaurant.com/ann-arbor-the-chop-house-ann-arbor-food-menu",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3854,7 +3835,7 @@
           "confidence": "high",
           "from_image": "https://images.squarespace-cdn.com/content/v1/5886158e8419c2220e164049/f1316277-ab0b-438e-8ee8-84b1a0c9a48e/TLW+Weekly+Lineup.jpg",
           "source_url": "https://thelastword.com/weekly",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3875,7 +3856,7 @@
           "confidence": "high",
           "from_image": "https://images.squarespace-cdn.com/content/v1/5886158e8419c2220e164049/f1316277-ab0b-438e-8ee8-84b1a0c9a48e/TLW+Weekly+Lineup.jpg",
           "source_url": "https://thelastword.com/weekly",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3896,7 +3877,7 @@
           "confidence": "high",
           "from_image": "https://images.squarespace-cdn.com/content/v1/5886158e8419c2220e164049/f1316277-ab0b-438e-8ee8-84b1a0c9a48e/TLW+Weekly+Lineup.jpg",
           "source_url": "https://thelastword.com/weekly",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3917,7 +3898,7 @@
           "confidence": "high",
           "from_image": "https://images.squarespace-cdn.com/content/v1/5886158e8419c2220e164049/f1316277-ab0b-438e-8ee8-84b1a0c9a48e/TLW+Weekly+Lineup.jpg",
           "source_url": "https://thelastword.com/weekly",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -3938,7 +3919,7 @@
           "confidence": "high",
           "from_image": "https://images.squarespace-cdn.com/content/v1/5886158e8419c2220e164049/f1316277-ab0b-438e-8ee8-84b1a0c9a48e/TLW+Weekly+Lineup.jpg",
           "source_url": "https://thelastword.com/weekly",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -3974,7 +3955,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.timhortons.com/offer-terms",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -4013,7 +3994,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://locations.tropicalsmoothiecafe.com/mi/ann-arbor/3400-washtenaw-ave",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4035,7 +4016,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://locations.tropicalsmoothiecafe.com/mi/ann-arbor/3400-washtenaw-ave",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -4071,7 +4052,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.upliftannarbor.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -4110,7 +4091,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.experience4m.com/menus/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4134,7 +4115,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.experience4m.com/menus/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4158,7 +4139,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.experience4m.com/menus/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4182,7 +4163,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.experience4m.com/menus/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4206,7 +4187,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.experience4m.com/menus/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4230,7 +4211,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.experience4m.com/menus/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4254,7 +4235,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.experience4m.com/menus/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -4290,7 +4271,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.vertex-coffee.com/menus",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -4332,7 +4313,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://vinologya2.com/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -4368,7 +4349,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://locations.wendys.com/united-states/mi/ann-arbor/3100-boardwalk",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4387,7 +4368,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://locations.wendys.com/united-states/mi/ann-arbor/3100-boardwalk",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
@@ -4429,7 +4410,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4454,7 +4435,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4479,7 +4460,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4504,7 +4485,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4529,7 +4510,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4554,7 +4535,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4579,7 +4560,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4604,7 +4585,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4629,7 +4610,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         },
         {
@@ -4654,7 +4635,7 @@
           "confidence": "high",
           "from_image": null,
           "source_url": "https://www.zingermansroadhouse.com/menus/happy-hour/",
-          "verified_at": "2026-12-19T10:27:41.252Z",
+          "verified_at": "2026-12-20T10:33:25.738Z",
           "reviewed": false
         }
       ]
